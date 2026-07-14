@@ -14,7 +14,7 @@ while(running){
         window.alert("Number is too too high");
     }
     else if (guess > (answer + 10)){
-        window.alert("Number is high ");
+        window.alert("Number is high");
     }
     else if (guess > answer){
         window.alert("High, You are almost there");
